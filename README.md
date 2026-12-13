@@ -4,9 +4,9 @@ An easy-to-use interface for solve linear programmation problems. In this softwa
 
 ## 🧑‍💻 For devs
 
-If you want to work with this code, make sure you have installed all modules, for this chek [This file](./DocFIles/instalationOfDependencies.md)
+If you want to work with this code, make sure you have installed all modules, for this chek [This file](doc/instalationOfDependencies.md)
 
-Also make sure you check [the documentation](./DocFIles/)
+Also make sure you check [the documentation](doc/)
 
 ## Technologies used
 
