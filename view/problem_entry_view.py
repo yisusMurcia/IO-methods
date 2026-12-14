@@ -70,7 +70,7 @@ class ProblemEntryView(QWidget):
         self.resize(400, 200)
 
     def add_variable(self):
-        if(len(self.__variables_names) == 2):
+        if len(self.__variables_names) == 2:
             self.__strategy_selection.setCurrentText("Simplex Method (Big m)")
             self.__strategy_selection.setEnabled(False)
         varname: str = "x"+str(len(self.__variables_names)+1)
@@ -113,13 +113,13 @@ class ProblemEntryView(QWidget):
         self.__variables_names = ["x1"]
         self.__obj_func_view.clean_all()
         self.__obj_func_view.add_variable("x1")
-        while self.__constraint_layout.layout().count() > 0:
-            item = self.__constraint_layout.layout().itemAt(0)
+        constraint_layout = self.__constraint_layout.layout()
+        while constraint_layout.count() > 0:
+            item = constraint_layout.takeAt(0)
             widget = item.widget()
             if widget is not None:
                 widget.setParent(None)
                 widget.deleteLater()
-            else:
-                self.__constraint_layout.layout().removeItem(item)
+        self.__constraints_views = []
         self.add_constraint()
         self.update_variable_names_view()

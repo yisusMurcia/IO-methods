@@ -57,11 +57,12 @@ class ObjectiveFunctionView(QWidget):
         return ObjectiveFunction(coefficients, is_maximize)
     
     def clean_all(self):
-        while self.objective_input.layout().count() > 0:
-            item = self.objective_input.layout().itemAt(0)
+        objective_layout = self.objective_input.layout()
+        while objective_layout.count() > 0:
+            item = objective_layout.takeAt(0)
             widget = item.widget()
             if widget is not None:
                 widget.setParent(None)
                 widget.deleteLater()
-            else:
-                self.objective_input.layout().removeItem(item)
+        self.__line_edits.clear()
+        self.__variable_names.clear()

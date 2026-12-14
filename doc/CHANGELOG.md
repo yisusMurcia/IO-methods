@@ -1,25 +1,26 @@
 # Changelog 📃
 
-## V 2.0.0 - 2026-12-13
+## V 2.0.0 - 2026-12-14
 
 ### Fixed 
-- Issue with the program not properly handling the conversion of values containing M to float
+- Issue with the program not properly handling the conversion of values containing M to float.
+- Issue with the entry data view after using the clean all button.
 
 ### Refactored
 - Updated the `Value` class to remove the restriction on converting values containing M to float, allowing for more flexible handling of such values in calculations and comparisons.
 - Restructured the software architecture to improve maintainability and scalability, including the introduction of new classes and methods for better separation of concerns.
 ## V 1.4.0 - 2026-07-27
 ### Fixed
-- Issue with the program doesn´t considerate plane intersections for optimal points using the graphical method
+- Issue with the program doesn’t considerate plane intersections for optimal points using the graphical method
 
 ### Added
-- A tableu view process when the big M method is applied
+- A Tableau view process when the big M method is applied
 
 ## V 1.3.3 - 2026-06-04
 ### Fixed:
 - Empty window when use the back button
     - Deleting wrong view when using this function
-- Sensitivility analizer doesn´t working in big M method
+- Sensitivity analyzer doesn´t working in big M method
     - The inverse matrix has the artificial variables, causing an imposible matrix multiplication, the sizes didn´t match.
     - Using the varname as a index position
 
